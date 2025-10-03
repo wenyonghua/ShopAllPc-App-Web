@@ -1,0 +1,26 @@
+{
+  "name": "mall-app-web",
+  "version": "1.0.0",
+  "description": "电商系统移动端项目",
+  "scripts": {
+    "dev:h5": "uni -p h5",
+    "build:h5": "uni build -p h5",
+    "serve": "npm run dev:h5"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "^3.0.0-alpha-3081220230802001",
+    "@dcloudio/uni-app-plus": "^3.0.0-alpha-3081220230802001",
+    "@dcloudio/uni-h5": "^3.0.0-alpha-3081220230802001",
+    "@dcloudio/uni-mp-weixin": "^3.0.0-alpha-3081220230802001",
+    "vue": "^3.3.4",
+    "vuex": "^4.0.2"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.3.2",
+    "@dcloudio/uni-cli-shared": "^3.0.0-alpha-3081220230802001",
+    "@dcloudio/uni-stacktracey": "^3.0.0-alpha-3081220230802001",
+    "@dcloudio/vite-plugin-uni": "^3.0.0-alpha-3081220230802001",
+    "vite": "^4.4.4"
+  }
+}
+
